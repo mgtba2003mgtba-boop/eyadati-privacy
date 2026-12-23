@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية | عيادتي (Eyadati)</title>
+  <title>سياسة الخصوصية والدعم | عيادتي (Eyadati)</title>
   <style>
     :root {
       --primary: #004282;
+      --primary-dark: #002B5C;
       --primary-light: #F0F7FF;
       --bg: #F8FAFC;
       --card: #FFFFFF;
@@ -16,6 +17,9 @@
       --info-bg: #F0F7FF;
       --info-border: #BFDBFE;
       --info-text: #003163;
+      --warn-bg: #FFFBEB;
+      --warn-border: #FDE68A;
+      --warn-text: #78350F;
     }
     * { box-sizing: border-box; }
     body {
@@ -23,16 +27,16 @@
       font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.75;
     }
     header {
-      background: var(--primary);
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
       color: #fff;
-      padding: 28px 20px;
+      padding: 32px 20px;
       text-align: center;
     }
-    header h1 { margin: 0 0 6px; font-size: 1.65rem; }
-    header p { margin: 0; opacity: 0.92; font-size: 0.95rem; }
+    header h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    header p { margin: 0; opacity: 0.92; font-size: 0.94rem; }
     main {
       max-width: 820px;
       margin: 24px auto 48px;
@@ -47,8 +51,13 @@
     }
     .info {
       background: var(--info-bg);
-      border: 1px solid var(--info-border);
+      border-color: var(--info-border);
       color: var(--info-text);
+    }
+    .warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
     }
     h2 {
       margin: 0 0 10px;
@@ -56,77 +65,159 @@
       color: var(--primary);
     }
     .info h2 { color: var(--info-text); }
+    .warn h2 { color: var(--warn-text); }
+    h3 {
+      margin: 14px 0 4px;
+      font-size: 1rem;
+      color: var(--text);
+    }
     ul { margin: 8px 0 0; padding-inline-start: 20px; }
-    .en { direction: ltr; text-align: left; }
-    a { color: var(--primary); font-weight: 600; }
+    li { margin-bottom: 6px; }
+    p { margin: 8px 0; }
+    .en {
+      direction: ltr;
+      text-align: left;
+      color: var(--muted);
+      font-size: 0.93rem;
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+      margin-top: 12px;
+    }
+    .info .en, .warn .en {
+      color: inherit;
+      opacity: 0.92;
+      border-top-color: rgba(0, 0, 0, 0.12);
+    }
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin-top: 10px;
+    }
+    .faq-item:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 0.88rem;
       padding: 16px;
     }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.35rem; }
+      .card { padding: 18px; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>سياسة الخصوصية — تطبيق عيادتي (Eyadati)</h1>
-    <p>Privacy Policy • com.eyadati.app • آخر تحديث: 2026-12-20</p>
+    <h1>سياسة الخصوصية والدعم — تطبيق عيادتي (Eyadati)</h1>
+    <p>Privacy Policy &amp; Support • com.eyadati.app • الإصدار 1.0.5 • آخر تحديث: 2026-12-24</p>
   </header>
 
   <main>
     <section class="card info">
-      <h2>طبيعة التطبيق وإخلاء المسؤولية</h2>
+      <h2>طبيعة التطبيق والتصفح الحر بدون حساب</h2>
       <p>
-        تطبيق <strong>عيادتي (Eyadati)</strong> هو منصة <strong>دليل أعمال محلي وتنظيم حجز المواعيد إدارياً</strong> فقط في محافظة ذي قار.
-        لا يقدم التطبيق أي استشارة طبية أو تشخيص أو علاج أو وصفات طبية أو خدمة طوارئ، ولا يجمع أو يخزن أي سجلات طبية أو صور وصفات.
+        تطبيق <strong>عيادتي (Eyadati)</strong> هو <strong>دليل محلي مجاني لتنسيق المواعيد إدارياً</strong> في محافظة ذي قار (العراق).
+        يفتح التطبيق مباشرةً على الدليل <strong>دون اشتراط تسجيل الدخول أو إنشاء حساب</strong> للاطلاع على العناوين، أوقات الدوام وأيام العطل، المواقع على الخريطة، أو بدء الاتصال المباشر عبر الهاتف وواتساب.
       </p>
       <p class="en">
-        <strong>Notice:</strong> Eyadati is strictly a local business directory and administrative appointment-scheduling platform.
-        It does not provide medical advice, diagnosis, treatment, telemedicine, or emergency services, and does not collect or store prescriptions or medical records.
+        <strong>Notice:</strong> Eyadati is a free local directory and administrative appointment-coordination app in Dhi Qar, Iraq.
+        The app opens directly to the directory with <strong>no login required</strong> to browse addresses, working hours, weekly OFF days, maps, direct phone calls, and WhatsApp links.
+      </p>
+    </section>
+
+    <section class="card warn">
+      <h2>إخلاء المسؤولية والطوارئ (Emergency Disclaimer — 122)</h2>
+      <p>
+        لا يقدم تطبيق عيادتي أي تشخيص طبي أو استشارة علاجية أو طب عن بُعد أو وصفات دوائية أو سجلات مرضى، وليس مخصصاً للحالات الطارئة.
+        في الحالات الطارئة والحرجة، يُرجى التوجه فوراً إلى أقرب مستشفى أو الاتصال بالإسعاف الفوري العراقي على الرقم <strong>122</strong>.
+      </p>
+      <p class="en">
+        <strong>Medical &amp; Emergency Disclaimer:</strong> Eyadati does not provide medical advice, diagnosis, treatment, telemedicine, prescriptions, or patient health records, and is not intended for emergencies.
+        In a medical emergency, go immediately to the nearest hospital or call Iraqi Emergency Ambulance at <strong>122</strong>.
       </p>
     </section>
 
     <section class="card">
       <h2>1. البيانات التي نجمعها (Data We Collect)</h2>
       <ul>
-        <li><strong>بيانات التواصل والحساب:</strong> الاسم الكامل، رقم الهاتف، القضاء/المنطقة، ونوع الحساب (مستخدم أو صاحب منشأة).</li>
-        <li><strong>بيانات طلب الحجز:</strong> اسم التواصل، رقم الهاتف، الوقت المفضل أو الملاحظات العامة الاختيارية، والعنوان فقط عند اختيار المستخدم لزيارة موقعية أو توصيل.</li>
-        <li><strong>الموقع الجغرافي (اختياري وعند الموافقة فقط):</strong> لعرض أقرب المنشآت المدرجة في الدليل على الخريطة وحساب المسار. لا يُربط الموقع بهوية المستخدم.</li>
+        <li><strong>التصفح الحر كزائر:</strong> لا يُشترط تقديم أي بيانات شخصية لتصفح الدليل والبحث والاطلاع على أوقات الدوام والمواقع.</li>
+        <li><strong>عند تسجيل الدخول الاختياري:</strong> يمكنك اختيارياً تسجيل الدخول باستخدام <strong>Google</strong> أو <strong>Apple</strong> (مع خيار تخطي رقم الهاتف)، أو برقم الهاتف. نحفظ فقط البيانات الأساسية للحساب: الاسم، القضاء/المنطقة، نوع الحساب (مستخدم أو صاحب منشأة)، ورقم الهاتف عند إدخاله طوعياً، وصورة الحساب عند اختيار Google أو توفرها.</li>
+        <li><strong>عند إرسال طلب تنسيق موعد أو تواصل اختيارياً:</strong> اسم التواصل، رقم الهاتف، الوقت المفضل أو الملاحظات العامة الاختيارية، والعنوان فقط عند اختيار زيارة موقعية أو توصيل طوعياً.</li>
+        <li><strong>الموقع الجغرافي (أثناء استخدام التطبيق فقط):</strong> اختياري وعند منح الإذن فقط لعرض المسافة وحساب المسار على الخريطة. لا يُربط الموقع بهوية المستخدم ولا يُستخدم في الخلفية.</li>
+        <li><strong>بيانات لا نجمعها:</strong> لا نجمع أي سجلات مرضى، تشخيصات، أعراض، نتائج فحوصات، أو صور وصفات.</li>
       </ul>
       <p class="en">
-        <strong>Collected Data:</strong> Contact name, phone number, district/area, optional general scheduling notes (and address only if a location visit is requested), and approximate/precise location solely when permission is granted to display nearby listings on the map (not linked to user identity). We do NOT collect health records, diagnoses, symptoms, or prescription images.
+        <strong>Collected Data:</strong> Browsing requires no account or personal data. When users voluntarily sign in (via optional Google Sign-In, Sign in with Apple with skip-phone option, or phone number) or submit a scheduling/contact request, we collect only contact name, phone number (if provided), district/area, optional general scheduling notes, and an address only when a location visit or delivery is voluntarily requested. Location permission (When In Use only) is optional to display nearby listings and routes and is not linked to user identity. We do <strong>NOT</strong> collect medical records, diagnoses, symptoms, lab results, or prescription images.
       </p>
     </section>
 
     <section class="card">
-      <h2>2. استخدام البيانات ومشاركتها (How We Use &amp; Share Data)</h2>
+      <h2>2. استخدام البيانات ومشاركتها والخدمات الخارجية (Use, Sharing &amp; Services)</h2>
       <p>
-        تُستخدم البيانات حصراً لتنظيم طلب الحجز أو التواصل مع المنشأة التي يختارها المستخدم. لا نبيع بيانات المستخدمين ولا نشاركها مع أي جهات إعلانية.
+        تُستخدم البيانات حصراً لتنظيم طلب التنسيق أو التواصل مع المنشأة التي يختارها المستخدم. <strong>لا نبيع بيانات المستخدمين</strong>، ولا نستخدم إعلانات طرف ثالث أو أدوات تتبع إعلانية.
       </p>
+      <ul>
+        <li><strong>Supabase:</strong> قاعدة البيانات، المصادقة، وتخزين الصور عبر اتصال مشفّر <code>HTTPS / TLS</code>.</li>
+        <li><strong>Sign in with Apple / Google Sign-In:</strong> خيارات تسجيل دخول اختيارية ومباشرة.</li>
+        <li><strong>OpenStreetMap / OSRM:</strong> لعرض الخرائط والمسارات الجغرافية.</li>
+        <li><strong>روابط الهاتف وواتساب (<code>tel:</code> / <code>wa.me</code>):</strong> تُفتح خارج التطبيق مباشرةً مع الجهة التي تختارها.</li>
+      </ul>
       <p class="en">
-        User data is used solely to coordinate appointment or contact requests with the user's chosen listed provider. We never sell user data or share it with third-party advertisers.
+        Data is used strictly to coordinate requests with the user's chosen listed provider. We never sell user data and do not use third-party advertising SDKs or trackers. External services include Supabase (encrypted HTTPS/TLS backend, Auth, and Storage), optional Sign in with Apple and Google Sign-In, OpenStreetMap/OSRM maps, and direct external <code>tel:</code> / <code>wa.me</code> links.
       </p>
     </section>
 
     <section class="card">
-      <h2>3. أمان البيانات وحذف الحساب (Security &amp; Account Deletion)</h2>
+      <h2>3. أمان البيانات وحذف الحساب نهائياً (Security &amp; Account Deletion)</h2>
       <p>
-        تُحفظ رموز الدخول بشكل مجزّأ (SHA-256) ولا تُعرض أبداً. يمكنك حذف حسابك وبياناتك نهائياً في أي وقت من داخل التطبيق عبر:
-        <strong>المزيد ← حذف الحساب نهائياً</strong>، أو عبر صفحة الويب المخصصة:
+        جميع الاتصالات مشفّرة عبر <code>HTTPS / TLS</code>، وتُحفظ رموز الدخول مجزّأة (Salted <code>SHA-256</code>) ولا تُعرض أبداً.
+        يمكنك حذف حسابك وجميع بياناتك نهائياً وفوراً من داخل التطبيق عبر:
+        <strong>المزيد ← حذف الحساب نهائياً</strong>،
+        أو عبر صفحة الويب المخصصة:
         <a href="delete-account.html">طلب حذف الحساب عبر الويب (Delete Account Page)</a>.
       </p>
+      <p class="en">
+        All network traffic uses HTTPS/TLS encryption and PINs are stored as salted SHA-256 hashes. Users can permanently delete their account and associated data immediately in-app via <strong>More &rarr; Delete Account Permanently</strong>, or through the <a href="delete-account.html">Web Account Deletion Page</a>.
+      </p>
     </section>
 
-    <section class="card">
-      <h2>4. التواصل والدعم (Contact Us)</h2>
-      <p>
-        لأي استفسار حول الخصوصية أو البيانات:
-        <br />البريد الإلكتروني: <a href="mailto:frkht799@gmail.com">frkht799@gmail.com</a>
-        <br />واتساب / هاتف الدعم: <a href="https://wa.me/9647822096866">+9647822096866</a>
+    <section class="card" id="support">
+      <h2>4. الدعم الفني والأسئلة الشائعة (Support &amp; FAQ)</h2>
+      <div class="faq-item">
+        <h3>هل يلزم تسجيل الدخول لاستخدام التطبيق؟</h3>
+        <p>لا. التصفح والبحث والاطلاع على العناوين وأوقات الدوام والخرائط والاتصال المباشر متاحة مجاناً بدون حساب.</p>
+      </div>
+      <div class="faq-item">
+        <h3>هل يقدّم التطبيق استشارات أو وصفات؟</h3>
+        <p>لا. التطبيق دليل محلي وتنسيق مواعيد إدارية فقط. للطوارئ يُرجى الاتصال بالإسعاف العراقي الفوري <strong>122</strong>.</p>
+      </div>
+      <div class="faq-item">
+        <h3>كيف أحذف حسابي أو أبلغ عن خطأ في بيانات منشأة؟</h3>
+        <p>يمكن حذف الحساب فوراً من داخل التطبيق (المزيد ← حذف الحساب نهائياً)، أو مراسلة فريق الدعم عبر البريد أو واتساب أدناه لتصحيح بيانات أي منشأة أو إزالتها.</p>
+      </div>
+      <p class="en">
+        <strong>Support Summary:</strong> No login is required to browse listings, hours, maps, or call providers directly. For listing corrections, technical issues, or account deletion assistance, contact us using the details below. In emergencies in Iraq, call <strong>122</strong>.
       </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>5. التواصل والدعم (Contact Us)</h2>
+      <ul>
+        <li><strong>البريد الإلكتروني (Email):</strong> <a href="mailto:frkht799@gmail.com">frkht799@gmail.com</a></li>
+        <li><strong>واتساب / هاتف الدعم (WhatsApp / Support):</strong> <a href="https://wa.me/9647822096866">+9647822096866</a></li>
+        <li><strong>ساعات الدعم:</strong> يومياً من 9:00 صباحاً حتى 9:00 مساءً (بتوقيت بغداد، ذي قار – العراق)</li>
+      </ul>
     </section>
   </main>
 
-  <footer>&copy; 2026 Eyadati (عيادتي) — جميع الحقوق محفوظة</footer>
+  <footer>&copy; 2026 Eyadati (عيادتي) — محافظة ذي قار، العراق — جميع الحقوق محفوظة</footer>
 </body>
 </html>
